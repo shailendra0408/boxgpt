@@ -9,3 +9,4 @@ __pycache__/
 *.log
 ocr_test_response.json
 .DS_Store
+*.dump
